@@ -1,16 +1,15 @@
-## Hi there 👋
+# Abdelrahman Al-Meshwady
 
-<!--
-**BodaTheDev/BodaTheDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend engineer. I build the part of a product that has to keep working after launch: the APIs, the data model, the queues, and the server it all runs on.
 
-Here are some ideas to get you started:
+### Stack
+NestJS · TypeScript · Node.js · MongoDB · PostgreSQL · Redis · RabbitMQ · Docker · Nginx
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I've built
+- **WeCare**: the backend for a school platform, including its canteen management system
+- **Masarat**: an e-learning platform with protected video delivery for paying subscribers
+- **Wardaya**: e-commerce subscriptions with recurring deliveries and payment gateway integration
+- **Taxi Al-Khair**: a charity ride platform for low-income patients, running in production on my own Proxmox server
+
+### Find me
+[LinkedIn](https://www.linkedin.com/in/abdelrahman-al-meshwady) · [Portfolio](https://github.com/BodaTheDev/Portfolio)
