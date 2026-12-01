@@ -6,10 +6,7 @@ Backend engineer. I build the part of a product that has to keep working after l
 NestJS · TypeScript · Node.js · MongoDB · PostgreSQL · Redis · RabbitMQ · Docker · Nginx
 
 ### What I've built
-- **WeCare**: the backend for a school platform, including its canteen management system
-- **Masarat**: an e-learning platform with protected video delivery for paying subscribers
-- **Wardaya**: e-commerce subscriptions with recurring deliveries and payment gateway integration
-- **Taxi Al-Khair**: a charity ride platform for low-income patients, running in production on my own Proxmox server
+- 📚 **[Case studies](https://github.com/BodaTheDev/case-studies)**: architecture write-ups for five production backends (WeCare, Relive for Hospitals, Alkayyif, Theqa, Taxi Al-Khair). No code or data, just the decisions and trade-offs.
 
 ### Find me
 [LinkedIn](https://www.linkedin.com/in/abdelrahman-al-meshwady) · [Portfolio](https://github.com/BodaTheDev/Portfolio)
